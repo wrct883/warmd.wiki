@@ -90,7 +90,8 @@ Your code must be reviewed by at least one person before it is merged with `mast
 ## Adding New Issues
 We'll be managing our todo list and backlog using Github's built-in [Project boards](https://help.github.com/articles/about-project-boards/) and [Issue management](https://help.github.com/articles/about-issues/). To add a new Issue, follow the steps below:
 1. Go to the Issues tab in the repo and click "New Issue".
-2. Give the issue a descriptive title. Optionally include a longer description if clarity is needed. On the sidebar, add a label depending on what kind of Issue it is. Add an assignee if one exists, but otherwise, leave this blank.
-3. Go to the Projects page, choose the "WRCT: A Radio Music Database" project, and click "Add cards" in the top right corner.
-4. Search for the Issue you just created, and move the card to the "Todo" column.
-5. As an Issue starts getting worked on and eventually goes into code review and gets finished, move the relevant card to the appropriate column in the Projects board.
+2. Give the issue a descriptive title. Optionally include a longer description if clarity is needed. 
+3. On the sidebar, add a label depending on what kind of Issue it is. Add an assignee if one exists, but otherwise, leave this blank. For the Project, add "WRCT: A Radio Music Database". 
+4. Go to the Projects page, choose the "WRCT: A Radio Music Database" project, and click "Add cards" in the top right corner.
+5. Search for the Issue you just created, and move the card to the "Todo" column.
+6. As an Issue starts getting worked on and eventually goes into code review and gets finished, move the relevant card to the appropriate column in the Projects board.
