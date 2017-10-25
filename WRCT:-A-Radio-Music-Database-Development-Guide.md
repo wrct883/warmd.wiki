@@ -1,5 +1,18 @@
 # WRCT: A Radio Music Database Development Guide
 
+* [Getting Started](#getting-started)
+* [Contributing](#contributing)
+* [Commit Message Format](#commit-message-format)
+    - [Type](#type)
+    - [Scope](#scope)
+    - [Subject](#subject)
+* [Testing](#testing)
+* [Pull Requests](#pull-requests)
+    - [Creating A Pull Request](#creating-a-pull-request)
+    - [Code Review](#code-review)
+* [Adding New Issues](#adding-new-issues)
+
+
 ## Getting Started
 To get started developing, do this:
 
@@ -68,13 +81,13 @@ The subject contains succinct description of the change:
 **Always write tests for your changes! Pull Requests that add features without testing them will not be merged!** We'll be using [Mocha](http://mochajs.org) for testing both locally and on TravisCI. You can run tests locally using the `npm test` command. By default, this will run all tests, so if you want to run just some tests, or everything _except_ some tests, check out Mocha's [exclusive tests](https://mochajs.org/#exclusive-tests) or [inclusive tests](https://mochajs.org/#inclusive-tests).
 
 ## Pull Requests
-### Creating a Pull Request
+### Creating A Pull Request
 When you're all done with the changes on your branch, [open a Pull Request](https://help.github.com/articles/creating-a-pull-request/). Title the Pull Request "WARMD #n - Subject", where "n" is the number of the Issue you were working on and "Subject" is a short description about the change written according to our [commit message format](#subject). Set the "base fork" to be `malexandert/warmd` and the "base branch" to be `master`. In the Pull Request message, tag your assigned reviewer or Marcus (@malexandert) and the Issue you're referencing (#n), and, if the change is complex, include a short description of what you did.
 
-### Code review
+### Code Review
 Your code must be reviewed by at least one person before it is merged with `master`. During this, a reviewer will read your code, make sure your tests pass, and ask questions or give feedback. After a "round" of review, you will have the opportunity to correct any bugs or answer any questions that the reviewer asked. Also, if you notice something before the reviewer points it out, you can still commit to your branch while it is in review. When all of the reviewer's concerns have been addressed and they give you an LGTM ("looks good to me"), your branch will be merged with the `master` branch and your PR will be closed. 
 
-## Adding new Issues
+## Adding New Issues
 We'll be managing our todo list and backlog using Github's built-in [Project boards](https://help.github.com/articles/about-project-boards/) and [Issue management](https://help.github.com/articles/about-issues/). To add a new Issue, follow the steps below:
 1. Go to the Issues tab in the repo and click "New Issue".
 2. Give the issue a descriptive title. Optionally include a longer description if clarity is needed. On the sidebar, add a label depending on what kind of Issue it is. Add an assignee if one exists, but otherwise, leave this blank.
