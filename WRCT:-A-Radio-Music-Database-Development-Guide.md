@@ -16,19 +16,19 @@
 ## Getting Started
 To get started developing, do this:
 
-0. (MacOS only) Install [brew](https://brew.sh/)
+0. (MacOS only) Install [brew](https://brew.sh/), a package manager for MacOS
 1. Download Node.js
     - On Ubuntu: In Terminal, run `sudo apt-get install nodejs`
     - On MacOS: In Terminal, run `brew install node`
 2. Install [n](https://github.com/tj/n)
-    - In Terminal, run `npm install -g n`. If the command says permission denied, run `sudo npm install -g n`
+    - In Terminal, run `npm install -g n`. If the command says permission denied, run `sudo npm install -g n` and input your password when prompted
 3. Download and setup MySQL
     - On Ubuntu: In Terminal, run `sudo apt-get install mysql-server` and then follow this [configuration guide](https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-16-04#step-2-—-configuring-mysql)
     - On MacOS: In Terminal, run `brew install mysql` and then follow the "Additional Configuration" described in [this guide](https://gist.github.com/nrollr/3f57fc15ded7dddddcc4e82fe137b58e)
 4. Log into the MySQL shell using whatever login and password you created in the previous step. Create a new database `warmd` with the command `CREATE DATABASE warmd;`
 5. Clone the repo `git clone https://github.com/malexandert/warmd.git`
 6. Make a copy of `configs/keys.example.js` and rename it to `keys.js`. Replace the host, user, password, database, and charset with `localhost`, your MySQL username, your MySQL password, `warmd` and `utf8` respectively
-7. Run `npm install` to install all dependencies
+7. `cd` into the `warmd` directory and run `npm install` to install all dependencies
 8. To start the development server, run `npm start`. To run the test suite, run `npm test`
 
 ## Contributing
