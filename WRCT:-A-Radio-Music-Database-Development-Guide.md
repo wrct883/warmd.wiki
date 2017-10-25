@@ -27,8 +27,8 @@ To get started developing, do this:
     - On MacOS: In Terminal, run `brew install mysql` and then follow the "Additional Configuration" described in [this guide](https://gist.github.com/nrollr/3f57fc15ded7dddddcc4e82fe137b58e)
 4. Log into the MySQL shell using whatever login and password you created in the previous step. Create a new database `warmd` with the command `CREATE DATABASE warmd;`
 5. Clone the repo `git clone https://github.com/malexandert/warmd.git`
-6. Make a copy of `configs/keys.example.js` and rename it to `keys.js`. Replace the host, user, password, database, and charset with `localhost`, your MySQL username, your MySQL password, `warmd` and `utf8` respectively
-7. `cd` into the `warmd` directory and run `npm install` to install all dependencies
+6. In the `warmd` directory, under `config`, make a copy of `keys.example.js` and rename it to `keys.js`. In that file, replace the host, user, password, database, and charset with `localhost`, your MySQL username, your MySQL password, `warmd` and `utf8` respectively
+7. Also within the `warmd` directory, run `npm install` to install all dependencies
 8. To start the development server, run `npm start`. To run the test suite, run `npm test`
 
 ## Contributing
