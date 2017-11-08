@@ -35,6 +35,11 @@ To get started developing, do this:
 ## Contributing
 Here's how to contribute to warmd!
 
+0. Make sure your local copy of the repo is up to date!
+    ```
+    $ git checkout master
+    $ git pull
+    ```
 1. Look at the [Projects page](https://github.com/malexandert/warmd/projects/1) for "WRCT: A Radio Music Database Development Guide". In the "Todo" column, find an open Issue that you want to tackle.
 2. Create a branch named `WARMD-n` off of `master`, where "n" is the Issue number that you're trying to fix. For example, if you want to start working on Issue #42, name your branch `WARMD-42`.
     ```
