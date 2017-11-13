@@ -29,8 +29,9 @@ To get started developing, do this:
 5. Clone the repo `git clone https://github.com/malexandert/warmd.git`
 6. In the `warmd` directory, under `config`, make a copy of `keys.example.js` and rename it to `keys.js`. In that file, replace the host, user, password, database, and charset with `localhost`, your MySQL username, your MySQL password, `warmd` and `utf8` respectively
 7. `cd` into the `warmd` directory and run `npm install` to install all dependencies
-8. Run `mysql -u root -p < scripts/schema.sql`. This will populate the MySQL database that you created in step 6 with data that you can test on
-9. To start the development server, run `npm start`. To run the test suite, run `npm test`
+8. Run `sudo service mysql start` to start the MySQL database in the background and then run `mysql -u root -p < scripts/schema.sql`. This will populate the MySQL database that you created in step 6 with data that you can test on
+9. `cd` into `scripts` and run `./gencerts.sh`
+10. To start the development server, run `npm start` from the root directory of the project. To run the test suite, run `npm test`
 
 ## Contributing
 Here's how to contribute to warmd!
