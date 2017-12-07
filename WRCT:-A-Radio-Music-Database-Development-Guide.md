@@ -33,8 +33,10 @@ To get started developing, do this:
 8. `cd` into the `warmd` directory and run `npm install` to install all dependencies
     - If this returns an error, make sure step 3 succeeded and running `node -v` in your terminal returns `6.9.1`. Should be resolved with issue [#15](https://github.com/malexandert/warmd/issues/15)
 9. Run `sudo service mysql start` to start the MySQL database in the background and then run `mysql -u root -p < scripts/schema.sql`. This will populate the MySQL database that you created in step 6 with data that you can test on
-10. `cd` into `scripts` and run `./gencerts.sh`
-11. To start the development server, run `npm start` from the root directory of the project. To run the test suite, run `npm test`
+10. Open the MySQL prompt using `mysql -u root -p` and entering your root MySQL password when prompted. In the MySQL prompt, run `set global sql_mode='';`
+    - This is a workaround for a bug that will be fixed. Some tests won't pass without it.
+11. `cd` into `scripts` and run `./gencerts.sh`
+12. To start the development server, run `npm start` from the root directory of the project. To run the test suite, run `npm test`
 
 ## Contributing
 Here's how to contribute to warmd!
