@@ -22,16 +22,19 @@ To get started developing, do this:
     - On MacOS: In Terminal, run `brew install node`
 2. Install [n](https://github.com/tj/n)
     - In Terminal, run `npm install -g n`. If the command says permission denied, run `sudo npm install -g n` and input your password when prompted
-3. Download and setup MySQL
+3. Use n to install version 6.9.1 of Node by running `sudo n 6.9.1`
+    - For the time being, we'll be using this version of Node for development. The reason why we installed it this way as opposed to installing it in step 2 is because we can use n to switch easily to a newer version of Node later
+4. Download and setup MySQL
     - On Ubuntu: In Terminal, run `sudo apt-get install mysql-server` and then follow this [configuration guide](https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-16-04#step-2-—-configuring-mysql)
     - On MacOS: In Terminal, run `brew install mysql` and then follow the "Additional Configuration" described in [this guide](https://gist.github.com/nrollr/3f57fc15ded7dddddcc4e82fe137b58e)
-4. Log into the MySQL shell using whatever login and password you created in the previous step. Create a new database `warmd` with the command `CREATE DATABASE warmd;`
-5. Clone the repo `git clone https://github.com/malexandert/warmd.git`
-6. In the `warmd` directory, under `config`, make a copy of `keys.example.js` and rename it to `keys.js`. In that file, replace the host, user, password, database, and charset with `localhost`, your MySQL username, your MySQL password, `warmd` and `utf8` respectively
-7. `cd` into the `warmd` directory and run `npm install` to install all dependencies
-8. Run `sudo service mysql start` to start the MySQL database in the background and then run `mysql -u root -p < scripts/schema.sql`. This will populate the MySQL database that you created in step 6 with data that you can test on
-9. `cd` into `scripts` and run `./gencerts.sh`
-10. To start the development server, run `npm start` from the root directory of the project. To run the test suite, run `npm test`
+5. Log into the MySQL shell using whatever login and password you created in the previous step. Create a new database `warmd` with the command `CREATE DATABASE warmd;`
+6. Clone the repo `git clone https://github.com/malexandert/warmd.git`
+7. In the `warmd` directory, under `config`, make a copy of `keys.example.js` and rename it to `keys.js`. In that file, under `development`, replace the host, user, password, database, and charset with `localhost`, your MySQL username, your MySQL password, `warmd` and `utf8` respectively
+8. `cd` into the `warmd` directory and run `npm install` to install all dependencies
+    - If this returns an error, make sure step 3 succeeded and running `node -v` in your terminal returns `6.9.1`. See issue [#15](https://github.com/malexandert/warmd/issues/15)
+9. Run `sudo service mysql start` to start the MySQL database in the background and then run `mysql -u root -p < scripts/schema.sql`. This will populate the MySQL database that you created in step 6 with data that you can test on
+10. `cd` into `scripts` and run `./gencerts.sh`
+11. To start the development server, run `npm start` from the root directory of the project. To run the test suite, run `npm test`
 
 ## Contributing
 Here's how to contribute to warmd!
